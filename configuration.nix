@@ -84,7 +84,6 @@ in {
       enable = true;
       remotePlay.openFirewall = true;
       dedicatedServer.openFirewall = true;
-      package = pkgs.millennium-steam;
       gamescopeSession.enable = true;
     };
 
@@ -391,5 +390,4 @@ in {
 
   # something something don't change unless new install something something
   system.stateVersion = "26.11";
-  nixpkgs.overlays = [inputs.millennium.overlays.default];
 }
