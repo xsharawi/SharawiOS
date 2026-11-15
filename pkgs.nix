@@ -203,7 +203,6 @@ in {
       scrcpy
       woomer
       nix-search-tv
-      nnd
       terraform
       terraform-providers.dmacvicar_libvirt
       dnsmasq
