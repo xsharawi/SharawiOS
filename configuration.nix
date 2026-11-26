@@ -9,6 +9,7 @@ in {
   imports = [
     ./hardware-configuration.nix
     inputs.home-manager.nixosModules.default
+    inputs.luciole.nixosModules.default
     ./pkgs.nix
     ./greetmytui.nix
     # ./fih.nix
@@ -53,6 +54,7 @@ in {
       portalPackage = pkgs.xdg-desktop-portal-umbriel;
     };
 
+    luciole.enable = true;
     thunar.enable = true;
     xfconf.enable = true;
     thunar.plugins = with pkgs; [
@@ -124,6 +126,7 @@ in {
   };
 
   services = {
+    bootvine.enable = true;
     elephant.enable = true;
     ratbagd.enable = true;
 
@@ -289,7 +292,6 @@ in {
   };
 
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.android_sdk.accept_license = true;
 
   xdg = {
     menus.enable = true;

@@ -188,8 +188,6 @@ in {
       kdePackages.okular
       openvpn
       heroic
-      android-studio
-      android-studio-tools
       kubernetes
       k3s
       binaryninja-free
@@ -224,6 +222,7 @@ in {
       mpv
       ffmpeg
       btop
+      amethyst-mod-manager
 
       #newpackage
 
