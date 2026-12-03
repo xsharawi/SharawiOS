@@ -223,6 +223,7 @@ in {
       ffmpeg
       btop
       amethyst-mod-manager
+      epic-games-launcher
 
       #newpackage
 
