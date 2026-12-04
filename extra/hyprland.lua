@@ -38,6 +38,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("hyprctl plugin load /etc/nixos/extra/hyprselect.so")
   hl.exec_cmd(terminal, { workspace = "2 silent" })
   hl.exec_cmd("zen-beta")
+  hl.exec_cmd("obsidian")
 end)
 
 hl.bind("F8", hl.dsp.exec_cmd("mpv ~/Music/lizard.mp3"), { repeating = true })
@@ -261,17 +262,28 @@ hl.layer_rule({
 })
 
 hl.window_rule({
+  name = "obsidian",
+  match = {
+    class = "md.obsidian.Obsidian",
+  },
+  workspace = "1 silent",
+})
+
+hl.window_rule({
   name = "zen",
   match = {
     class = "zen-beta",
+    initial_title = "!Little Zen",
   },
   workspace = "3 silent",
 })
 
--- hl.window_rule({
---   name = "term",
---   match = {
---     class = "md.obsidian.Obsidian",
---   },
---   workspace = "1 silent",
--- })
+-- WHO'S A GOOD LITTLE WINNNNDOOOOWWW UWU
+hl.window_rule({
+  name = "little-zen-floating",
+  match = {
+    initial_title = "Little Zen",
+    initial_class = "zen-beta",
+  },
+  float = true,
+})
