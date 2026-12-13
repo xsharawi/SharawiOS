@@ -119,6 +119,7 @@ in {
 
   boot = {
     loader.systemd-boot.enable = true;
+    loader.systemd-boot.consoleMode = "max";
     loader.efi.canTouchEfiVariables = true;
     kernelModules = ["kvm-intel" "kvm-nvidia"];
     kernelPackages = pkgs.linuxPackages_latest;

@@ -273,7 +273,7 @@ hl.window_rule({
   name = "zen",
   match = {
     class = "zen-beta",
-    initial_title = "!Little Zen",
+    initial_title = "negative:Little Zen",
   },
   workspace = "3 silent",
 })

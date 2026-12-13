@@ -224,6 +224,7 @@ in {
       btop
       amethyst-mod-manager
       epic-games-launcher
+      hyperfine
 
       #newpackage
 

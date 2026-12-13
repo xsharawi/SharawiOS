@@ -676,6 +676,24 @@
       local leap = require 'leap'
       vim.keymap.set({ 'n', 'x', 'o' }, '<leader>sa', '<Plug>(leap)')
       vim.keymap.set({ 'n' }, '<leader>ff', "<CMD>Oil<CR>")
+      vim.keymap.set("n", "<leader>man", function()
+        vim.ui.input({ prompt = "man: " }, function(input)
+          if not input or input == "" then
+            return
+          end
+
+          local output = vim.fn.system({ "man", input })
+
+          vim.cmd("belowright new")
+          vim.bo.buftype = "nofile"
+          vim.bo.bufhidden = "wipe"
+          vim.bo.swapfile = false
+          vim.bo.filetype = "man"
+
+          vim.api.nvim_buf_set_lines(0, 0, -1, false, vim.split(output, "\n"))
+          vim.bo.modifiable = false
+        end)
+      end, { desc = "Open man page" })
     '';
 
     autocmds = [
